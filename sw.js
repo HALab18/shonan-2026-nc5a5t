@@ -1,6 +1,6 @@
 // 湘南遠征プラン: オフライン表示用 Service Worker(ネット優先・失敗時はキャッシュ)
 const CACHE = 'shonan-2026-v1';
-const CORE = ['./', './index.html', './shonan-2026.ics'];
+const CORE = ['./', './index.html', './ramen.html', './shonan-2026.ics'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
